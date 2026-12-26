@@ -28,10 +28,10 @@ const STORE_CONFIG = {
 const PRODUCTS = [
   {
     id: 1,
-    name: 'Taza Hello Kitty Moño Rosa',
-    category: 'Hello Kitty',
+    name: 'Diseño de Taza',
+    category: 'Taza de ceramica',
     price: 289,
-    image: 'https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format&fit=crop&w=700&q=80',
+    image: 'assets/imagen/tazas/floow-mood_tazas.png',
     description: 'Tierna taza de cerámica en acabado brillante con detalles en rosa pastel inspirada en la estética clásica kawaii.',
     material: 'Cerámica de alta temperatura',
     capacityMl: 350,
@@ -41,7 +41,7 @@ const PRODUCTS = [
   },
   {
     id: 2,
-    name: 'Taza Sakura & Hello Kitty Edition',
+    name: 'Taza Sakura &',
     category: 'Hello Kitty',
     price: 349,
     image: 'https://images.unsplash.com/photo-1577937927133-66ef06acdf18?auto=format&fit=crop&w=700&q=80',
